@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-01</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <div class="container ">
+        <div class="row">
+            <div class="col-md-12">
+                <form class="form-control my-5 d-flex flex-column justify-content-center align-content-center "
+                    onsubmit="return getdata()">
+                    <h5 class="text-center mt-5">Convert Dollars To Pounds</h5>
+                    <input type="text" id="dollar" name="dollar" placeholder="Enter the Amount" class="my-5 p-1">
+                    <input type="submit" name="Convert" value="Convert" class="btn btn-primary mb-3 d-block">
+                    <h3 class="text-center">The Amount Is : <span id="result" class="text-success"></span> </h3>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
